@@ -2,12 +2,12 @@ class Moti < Formula
   desc "Motivational quotes menu bar app for macOS"
   homepage "https://trymoti.app"
 
-  url "https://trymoti.app/Moti.dmg"
-  sha256 "801f44c4bcd54995a590335e1a2b5323a8c98095e48f76229e44788daaf3420d"
-  version "0.1.2"
+  url "https://www.trymoti.app/Moti.dmg"
+  sha256 "2b3251eef61555e11ece93755a969597061b8c7a5c540ebdeb21e063c65a5ef4"
+  version "0.2.0"
   license "MIT"
 
-  depends_on :macos => :catalina
+  depends_on :macos => :sonoma
 
   def install
     system "curl", "-L", "-o", "Moti.dmg", "https://www.trymoti.app/Moti.dmg"
